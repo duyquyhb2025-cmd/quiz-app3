@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiz Key</string>
+    <string name="accessibility_service_label">Quiz Key Auto-Select Service</string>
+    <string name="accessibility_service_description">Reads on-screen multiple-choice questions and helps match or select verified answers according to your chosen automation mode.</string>
+</resources>
